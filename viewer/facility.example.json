@@ -12,7 +12,10 @@
   "summary": [
     ["Normal running", "248 A · 163 kVA", "ok"],
     ["Main breaker carries locked-rotor current", "1,154 A needed", "fail"],
-    ["Transformer capacity for the added load", "Not confirmed", "check"]
+    ["Transformer 1000 kVA: pump room load", "163 kVA running (16%) · ~800 kVA at start", "ok"]
   ],
-  "warnings": ["Feed the fire pump ahead of the main breaker."]
+  "warnings": [
+    "Feed the fire pump ahead of the main breaker.",
+    "The 1000 kVA check assumes the transformer's other loads leave room for the pump room's load."
+  ]
 }
